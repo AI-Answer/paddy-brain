@@ -1,0 +1,63 @@
+# Paddy Brain
+
+Paddy Galloway's YouTube method as a working knowledge base: the full Creator Accelerator course (Cohort 11, 2026: 7 lectures, 5 Q&As, 5 group coaching calls, 2 Ultimate Sessions, bonus looms and pages) plus 7 public talks, organised by the job you are doing and served to Claude through an MCP server and a `/paddy` skill.
+
+**Private.** The course is paid material. The brain is for our own work; never publish transcripts or long excerpts.
+
+## Use it
+
+In Claude Code, anywhere:
+
+```
+/paddy ideas   I run a channel about X, here are my last 20 videos ...
+/paddy package <video idea>          → 10+ titles, 3-5 thumbnail concepts
+/paddy intro   <paste intro script>  → review and rewrite
+/paddy diagnose <video stats>        → why it under- or over-performed, what next
+/paddy ask     when should I switch a thumbnail?
+```
+
+Or just ask normally ("what would Paddy say about...", "review this title like Paddy"): the skill triggers on YouTube ideation, packaging, retention, testing and strategy work.
+
+## How it is organised
+
+```
+brain/
+  _hot.md            read first: his mental model, core rules, the order he works in, where the advice misfires
+  map.md             question or task → topic file; every named framework → where it lives
+  topics/            one file per job, each opening with "Do it now"
+    algorithm-and-audience  channel-strategy  ideas  packaging  titles  thumbnails
+    testing  intros  retention  diagnosis  business  ai-and-workflow
+  checklists.md      fast reviews: idea, title, thumbnail, intro, retention plan, test, channel
+  voice.md           how he explains things
+  glossary.md        caption fixes, team, course jargon
+  SPEC.md            how the brain is built and cited
+sources/
+  catalog.md         every source with its id
+  course/<ID>/       transcript (primary), chat (team answers), page (team posts), notes (AI summary, map only)
+  public/Y1-Y7       public talks and interviews (2024-2025)
+build/
+  extract/B1-B11     per-source extractions the brain was synthesised from
+  *_PROMPT.md        the prompts used, for rebuilding or adding sessions
+mcp/server.py        MCP server (stdio): start_here, read_brain, search, get_source, list_sources
+skill/SKILL.md       the /paddy skill
+scripts/             import_sources.py, strip_chat_duplicates.py, check_quotes.py
+```
+
+Every claim is cited to a session and timestamp, like `(L04 48:25)` = Week 4 lecture at 48:25. Session ids: `L00-L06` lectures, `QA1-QA5` Q&A, `GC1-GC5` group coaching, `US1-US2` Ultimate Sessions, `XL` bonus looms, `XP` bonus pages, `Y1-Y7` public talks. Team members (Romain, Raph, Dom, Arnav) are labelled when the view is theirs, not Paddy's.
+
+## Install
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+```bash
+git clone git@github.com:AI-Answer/paddy-brain.git ~/dani/paddy-brain
+claude mcp add paddy-brain -s user -- uv run --script ~/dani/paddy-brain/mcp/server.py
+ln -s ~/dani/paddy-brain/skill ~/.claude/skills/paddy
+```
+
+Claude Desktop: add the same command to `claude_desktop_config.json` under `mcpServers`.
+
+## Maintain
+
+- New session or cohort: export it, run `scripts/import_sources.py`, extract with `build/EXTRACT_PROMPT.md`, then update the affected topic files with `build/SYNTH_PROMPT.md`.
+- After any edit in `brain/`: `python3 scripts/check_quotes.py` must report 0 not found.

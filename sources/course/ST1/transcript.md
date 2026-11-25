@@ -1,0 +1,14 @@
+---
+id: ST1
+session: ST1
+title: "Welcome in everyone!"
+session_type: onboarding
+file_type: transcript
+origin: "Paddy Galloway Creator Accelerator, Cohort 11 (2026)"
+drive: https://docs.google.com/document/d/1MXggbzEL-dU_0GSK08IFS9F1qMezXJGn6G-0NQl4jas/edit?usp=drive_web
+words: 484
+---
+
+[00:00] Hello and welcome in to our official Circle community. This is the platform where everything for cohort 11 will be hosted and in this two-minute video I'm going to walk through everything you need to know about this platform, what to do before our welcome call on Sunday and a few other bits and pieces. So as you start here I want you to scroll down into this start here tab which is probably where you are right now and I want you to read this post here that says how to use this community. You scroll through here we have a detailed description of every different channel we have and I always encourage people to read this first just so you know where to put your different posts, where to ask questions, where to get different parts of feedback. We will be explaining more about this on Sunday's welcome call but for now just have a quick read through. Next up I would love you to take a look at our 11 community rules. These are all pretty standard and I think everyone here would be expecting rules like this but they help us foster this really supportive friendly community which is really important to myself and the team. The magic of this cohort as well as the you know great material, great frameworks, great support, it is the community and it
+[01:07] is the fact that we all rally around each other and lift each other up so I really would love everyone to read, familiarize themselves with these rules. If you have any questions whatsoever you can just leave them as a question here or you can DM Roman who will be your program manager. Alright after doing that check out the schedule tab. We have our first call scheduled for Sunday and this should be adjusting directly to the time zone you're in. The call is scheduled at 12 p.m. EST so you can go through, you can RSVP on that first welcome call and then you should also see all the other events added in here too. You can RSVP, add it to your Google Calendar, get email notifications, you have a lot of optionality with Circle and then finally before we wrap up here I would love for you to write an introduction. Write a quick introduction, say hi, talk about yourself, talk about your channel, why you joined the program, what you like to do in your spare time outside of being a big YouTube nerd, whatever it might be, write some stuff in here. It's always good to get to know everyone and get to know who we're working with throughout this cohort. So thank you everyone for
+[02:11] watching this video. If you have any questions leave them in a reply to this post and I am very excited to get started on Sunday.
