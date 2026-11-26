@@ -1,12 +1,12 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["mcp>=2,<3"]
+# dependencies = ["mcp>=2,<3", "fastembed", "numpy"]
 # ///
 """Paddy Brain MCP server: retrieval over Paddy Galloway's course knowledge.
 
 Run: uv run --script mcp/server.py   (stdio)
 """
-import math, os, re
+import hashlib, math, os, re, sys, threading
 from collections import Counter
 
 from mcp.server.mcpserver import MCPServer
@@ -14,6 +14,8 @@ from mcp.server.mcpserver import MCPServer
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BRAIN = os.path.join(ROOT, "brain")
 SOURCES = os.path.join(ROOT, "sources")
+CACHE = os.path.join(ROOT, "build", ".cache", "emb-bge-small.npz")
+RAW_LOG = re.compile(r"(?m)^(\d{2}:\d{2}:\d{2}\s|20\d\d-\d\d-\d\d \d\d:\d\d)")  # start of a raw chat log
 
 mcp = MCPServer(
     "paddy-brain",
@@ -90,39 +92,110 @@ def build_chunks():
                 if buf:
                     chunks.append((f"{sid} {ts or ''}".strip(), "transcript", title, "\n".join(buf)))
             else:
+                kind = "chat" if ftype == "chat" else "page"
+                if kind == "chat":  # keep the team's Q/A summary, drop the raw student chat log
+                    m = RAW_LOG.search(body)
+                    body = body[: m.start()] if m else body
                 blocks = re.split(r"(?m)^(?=Q: )", body) if "\nQ: " in body else body.split("\n\n")
                 for b in blocks:
                     if len(b.split()) >= 8:
-                        chunks.append((sid, ftype or "page", title, b.strip()))
+                        chunks.append((sid, kind, title, b.strip()))
     return chunks
 
 
+def pieces(chunks, max_words=110):
+    """Embedding units: brain sections split at list items / paragraphs (a long section would be truncated by
+    the model), other chunks whole. Returns [(chunk_index, text)]."""
+    out = []
+    for i, (_, kind, title, text) in enumerate(chunks):
+        if kind != "brain":
+            out.append((i, title + "\n" + text))
+            continue
+        head, buf = text.splitlines()[0], ""
+        for u in re.split(r"\n(?=\s*(?:[-*] |\d+\. |\*\*|\n))", text):
+            if buf and len((buf + u).split()) > max_words:
+                out.append((i, head + "\n" + buf))
+                buf = ""
+            buf += "\n" + u
+        if buf.strip():
+            out.append((i, head + "\n" + buf))
+    return out
+
+
 class Index:
+    """Hybrid search: BM25 keywords + local embeddings (bge-small), merged with reciprocal rank fusion.
+    Embeddings load in a background thread; until they are ready, search is keyword-only."""
+
     def __init__(self):
         self.chunks = build_chunks()
         self.toks = [tokens(c[2] + " " + c[3]) for c in self.chunks]
         self.df = Counter(t for ts in self.toks for t in set(ts))
         self.avg = sum(map(len, self.toks)) / max(1, len(self.toks))
         self.tf = [Counter(ts) for ts in self.toks]
+        self.model = self.vectors = self.parent = None
+        self.semantic_error = None
+        threading.Thread(target=self._load_semantic, daemon=True).start()
 
-    def search(self, query, kinds, limit):
-        q = tokens(query)
-        N = len(self.chunks)
-        scored = []
-        for i, c in enumerate(self.chunks):
-            if c[1] not in kinds:
-                continue
+    def _load_semantic(self):
+        try:
+            import numpy as np
+            from fastembed import TextEmbedding
+            model = TextEmbedding("BAAI/bge-small-en-v1.5")
+            units = pieces(self.chunks)
+            keys = [hashlib.sha1(t.encode()).hexdigest() for _, t in units]
+            cache = dict(np.load(CACHE)) if os.path.exists(CACHE) else {}
+            todo = [(k, t) for k, (_, t) in zip(keys, units) if k not in cache]
+            if todo:  # only new or edited text is embedded; a full build takes a few minutes
+                print(f"paddy-brain: embedding {len(todo)} chunks", file=sys.stderr, flush=True)
+                for (k, _), v in zip(todo, model.embed([t for _, t in todo], batch_size=32)):
+                    cache[k] = np.asarray(v, dtype=np.float32)
+                os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+                np.savez(CACHE, **cache)
+            self.vectors = np.stack([cache[k] for k in keys])
+            self.parent = np.array([i for i, _ in units])
+            self.model = model
+        except Exception as e:  # keyword search keeps working
+            self.semantic_error = f"{type(e).__name__}: {e}"
+
+    def _keyword(self, q, ok):
+        N, scored = len(self.chunks), []
+        for i in ok:
             tf, L, s = self.tf[i], len(self.toks[i]), 0.0
             for t in q:
                 if t in tf:
                     idf = math.log(1 + (N - self.df[t] + 0.5) / (self.df[t] + 0.5))
                     s += idf * tf[t] * 2.2 / (tf[t] + 1.2 * (0.25 + 0.75 * L / self.avg))
-            if c[1] == "brain":
-                s *= 1.3  # synthesized knowledge first
+            if self.chunks[i][1] == "brain":
+                s *= 1.3
             if s > 0:
                 scored.append((s, i))
-        scored.sort(reverse=True)
-        return [self.chunks[i] for _, i in scored[:limit]]
+        return [i for _, i in sorted(scored, reverse=True)[:50]]
+
+    def _semantic(self, query, ok):
+        import numpy as np
+        qv = np.asarray(next(iter(self.model.query_embed([query]))), dtype=np.float32)
+        best = np.full(len(self.chunks), -1.0)
+        np.maximum.at(best, self.parent, self.vectors @ qv)  # a chunk scores as its best piece
+        okset = set(ok)
+        return [int(i) for i in np.argsort(-best) if int(i) in okset][:50]
+
+    def search(self, query, kinds, limit):
+        ok = [i for i, c in enumerate(self.chunks) if c[1] in kinds]
+        rankings = [self._keyword(tokens(query), ok)]
+        if self.model is not None:
+            rankings.append(self._semantic(query, ok))
+        fused = {}
+        for ranking in rankings:
+            for pos, i in enumerate(ranking):
+                weight = 1.2 if self.chunks[i][1] == "brain" else 1.0  # synthesized knowledge first (tuned, build/eval/RESULTS.md)
+                fused[i] = fused.get(i, 0) + weight / (60 + pos + 1)
+        top = sorted(fused, key=lambda i: -fused[i])[:limit]
+        return [self.chunks[i] for i in top]
+
+    def mode(self):
+        if self.model is not None:
+            return "hybrid (keyword + meaning)"
+        return "keyword only (" + (self.semantic_error or "semantic index still loading") + ")"
 
 
 _index = None
@@ -163,18 +236,23 @@ def read_brain(file: str) -> str:
 
 @mcp.tool()
 def search(query: str, scope: str = "all", limit: int = 8) -> str:
-    """Keyword (BM25) search. scope: 'brain' (synthesized topic files), 'sources' (transcripts, team chat
-    answers, course pages) or 'all'. Use several phrasings and synonyms for better recall (e.g. 'CTR click
-    through rate packaging'). Returns cited snippets; open the full context with get_source or read_brain."""
+    """Hybrid search (keywords + meaning). Plain questions work ("people leave my video in the first minute"),
+    and so do Paddy's own terms ("CCN", "sandwich method"). scope: 'brain' (synthesized topic files),
+    'sources' (transcripts, team chat answers, course pages) or 'all'. Returns cited snippets; open the full
+    context with get_source or read_brain."""
     kinds = {"brain": {"brain"}, "sources": {"transcript", "chat", "page"}}.get(scope, {"brain", "transcript", "chat", "page"})
     hits = index().search(query, kinds, max(1, min(limit, 25)))
     if not hits:
         return "No matches. Try other words, or read_brain('map')."
+    if index().model is None:
+        hits_note = f"(search mode: {index().mode()})\n\n"
+    else:
+        hits_note = ""
     out = []
     for cite, kind, title, text in hits:
         snippet = text if len(text) < 1400 else text[:1400] + " ..."
         out.append(f"## [{cite}] ({kind}; {title})\n{snippet}")
-    return "\n\n".join(out)
+    return hits_note + "\n\n".join(out)
 
 
 @mcp.tool()
@@ -220,4 +298,5 @@ def list_sources() -> str:
 
 
 if __name__ == "__main__":
+    index()  # build the keyword index and start loading embeddings before the first query
     mcp.run()

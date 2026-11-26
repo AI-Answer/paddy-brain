@@ -39,6 +39,7 @@ build/
   extract/B1-B11     per-source extractions the brain was synthesised from
   *_PROMPT.md        the prompts used, for rebuilding or adding sessions
 mcp/server.py        MCP server (stdio): start_here, read_brain, search, get_source, list_sources
+                     search = hybrid: keywords (BM25) + meaning (local bge-small embeddings, no API key)
 skill/SKILL.md       the /paddy skill
 scripts/             import_sources.py, strip_chat_duplicates.py, check_quotes.py
 ```
@@ -56,6 +57,10 @@ ln -s ~/dani/paddy-brain/skill ~/.claude/skills/paddy
 ```
 
 Claude Desktop: add the same command to `claude_desktop_config.json` under `mcpServers`.
+
+## Search
+
+`search` merges two rankings: keyword (BM25), which is good at Paddy's own terms ("CCN", "sandwich method"), and meaning (a local embedding model, `bge-small`, 64 MB, runs on the machine, nothing leaves it), which is good at plain questions ("people leave my video in the first minute"). Brain topic files get a small boost. Embeddings are cached in `build/.cache/` (gitignored); a fresh clone builds them once in the background (about 6 minutes) and search is keyword-only until then. After edits only changed text is re-embedded. Measured on 24 realistic questions with a blind judge: see `build/eval/RESULTS.md`; rerun with `uv run --script scripts/eval_search.py`.
 
 ## Maintain
 

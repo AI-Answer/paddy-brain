@@ -1,0 +1,2245 @@
+{
+ "people leave my video in the first minute": {
+  "gold": [
+   "intros",
+   "retention"
+  ],
+  "keyword": [
+   [
+    "brain/topics/business#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/retention#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/retention#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/retention#Principles",
+    "brain"
+   ],
+   [
+    "brain/checklists#Title (topics/titles.md)",
+    "brain"
+   ]
+  ],
+  "embedding": [
+   [
+    "US1 40:17",
+    "transcript"
+   ],
+   [
+    "US1 45:53",
+    "transcript"
+   ],
+   [
+    "US1 42:05",
+    "transcript"
+   ],
+   [
+    "US1 47:03",
+    "transcript"
+   ],
+   [
+    "brain/checklists#Intro (topics/intros.md)",
+    "brain"
+   ]
+  ],
+  "hybrid": [
+   [
+    "US2 1:11:12",
+    "transcript"
+   ],
+   [
+    "L05 47:23",
+    "transcript"
+   ],
+   [
+    "L06 58:36",
+    "transcript"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "Y1 01:46:41",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/retention#Principles",
+    "brain"
+   ],
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "US2 1:11:12",
+    "transcript"
+   ],
+   [
+    "L05 47:23",
+    "transcript"
+   ]
+  ]
+ },
+ "feeling burned out and unmotivated about my channel": {
+  "gold": [
+   "ai-and-workflow"
+  ],
+  "keyword": [
+   [
+    "Y2 01:30:24",
+    "transcript"
+   ],
+   [
+    "US2 20:39",
+    "transcript"
+   ],
+   [
+    "QA1 19:50",
+    "transcript"
+   ],
+   [
+    "Y5 00:30:42",
+    "transcript"
+   ],
+   [
+    "L00-chat",
+    "chat"
+   ]
+  ],
+  "embedding": [
+   [
+    "US2 1:16:33",
+    "transcript"
+   ],
+   [
+    "US1 38:54",
+    "transcript"
+   ],
+   [
+    "US2 1:17:46",
+    "transcript"
+   ],
+   [
+    "US2 59:56",
+    "transcript"
+   ],
+   [
+    "US2 1:18:57",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "US2 20:39",
+    "transcript"
+   ],
+   [
+    "Y3 01:20:31",
+    "transcript"
+   ],
+   [
+    "US1 1:16:11",
+    "transcript"
+   ],
+   [
+    "Y5 00:17:28",
+    "transcript"
+   ],
+   [
+    "Y2 01:30:24",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "US2 20:39",
+    "transcript"
+   ],
+   [
+    "Y3 01:20:31",
+    "transcript"
+   ],
+   [
+    "US1 1:16:11",
+    "transcript"
+   ],
+   [
+    "Y5 00:17:28",
+    "transcript"
+   ],
+   [
+    "brain/topics/thumbnails#Mistakes he calls out",
+    "brain"
+   ]
+  ]
+ },
+ "my videos get impressions but nobody clicks": {
+  "gold": [
+   "packaging",
+   "titles",
+   "thumbnails",
+   "diagnosis"
+  ],
+  "keyword": [
+   [
+    "brain/topics/testing#Principles",
+    "brain"
+   ],
+   [
+    "XL2 03:17",
+    "transcript"
+   ],
+   [
+    "brain/topics/packaging#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/packaging#Principles",
+    "brain"
+   ],
+   [
+    "brain/topics/algorithm-and-audience#Principles",
+    "brain"
+   ]
+  ],
+  "embedding": [
+   [
+    "brain/topics/algorithm-and-audience#Do it now",
+    "brain"
+   ],
+   [
+    "QA4 37:14",
+    "transcript"
+   ],
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "brain/checklists#Thumbnail (topics/thumbnails.md)",
+    "brain"
+   ],
+   [
+    "QA2-chat",
+    "chat"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA2-chat",
+    "chat"
+   ],
+   [
+    "QA3 28:09",
+    "transcript"
+   ],
+   [
+    "brain/checklists#Thumbnail (topics/thumbnails.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/algorithm-and-audience#Do it now",
+    "brain"
+   ],
+   [
+    "L02-chat",
+    "chat"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/checklists#Test or switch decision (topics/testing.md)",
+    "brain"
+   ],
+   [
+    "brain/checklists#Thumbnail (topics/thumbnails.md)",
+    "brain"
+   ],
+   [
+    "QA2-chat",
+    "chat"
+   ],
+   [
+    "QA3 28:09",
+    "transcript"
+   ],
+   [
+    "L02-chat",
+    "chat"
+   ]
+  ]
+ },
+ "hook": {
+  "gold": [
+   "intros"
+  ],
+  "keyword": [
+   [
+    "QA5-chat",
+    "chat"
+   ],
+   [
+    "brain/checklists#Retention plan (topics/retention.md)",
+    "brain"
+   ],
+   [
+    "L05 52:15",
+    "transcript"
+   ],
+   [
+    "brain/topics/retention#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "L02-idea-development-template",
+    "idea-development-template"
+   ]
+  ],
+  "embedding": [
+   [
+    "QA5-chat",
+    "chat"
+   ],
+   [
+    "US1 44:45",
+    "transcript"
+   ],
+   [
+    "L02-idea-development-template",
+    "idea-development-template"
+   ],
+   [
+    "GC2 05:20",
+    "transcript"
+   ],
+   [
+    "L00 34:50",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA5-chat",
+    "chat"
+   ],
+   [
+    "L02-idea-development-template",
+    "idea-development-template"
+   ],
+   [
+    "brain/topics/intros#Do it now",
+    "brain"
+   ],
+   [
+    "US1 44:45",
+    "transcript"
+   ],
+   [
+    "L05-chat",
+    "chat"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/retention#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "brain/topics/intros#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/retention#Principles",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/intros#Edge cases and team takes",
+    "brain"
+   ]
+  ]
+ },
+ "how do I come up with video ideas": {
+  "gold": [
+   "ideas"
+  ],
+  "keyword": [
+   [
+    "L04 01:19",
+    "transcript"
+   ],
+   [
+    "brain/_hot#The rules he decides by",
+    "brain"
+   ],
+   [
+    "L02 04:20",
+    "transcript"
+   ],
+   [
+    "Y4 00:59:58",
+    "transcript"
+   ],
+   [
+    "Y1 00:55:07",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "brain/topics/packaging#Do it now",
+    "brain"
+   ],
+   [
+    "XL3 01:06",
+    "transcript"
+   ],
+   [
+    "brain/map#By task",
+    "brain"
+   ],
+   [
+    "L04 01:19",
+    "transcript"
+   ],
+   [
+    "XL1 07:39",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "L04 01:19",
+    "transcript"
+   ],
+   [
+    "Y4 00:57:52",
+    "transcript"
+   ],
+   [
+    "Y3 01:22:46",
+    "transcript"
+   ],
+   [
+    "Y3 00:52:21",
+    "transcript"
+   ],
+   [
+    "L04 03:57",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "L04 01:19",
+    "transcript"
+   ],
+   [
+    "Y4 00:57:52",
+    "transcript"
+   ],
+   [
+    "Y3 01:22:46",
+    "transcript"
+   ],
+   [
+    "L04 03:57",
+    "transcript"
+   ],
+   [
+    "Y3 00:52:21",
+    "transcript"
+   ]
+  ]
+ },
+ "what should I put on my thumbnail": {
+  "gold": [
+   "thumbnails"
+  ],
+  "keyword": [
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "Y1 01:21:19",
+    "transcript"
+   ],
+   [
+    "Y3 01:40:04",
+    "transcript"
+   ],
+   [
+    "Y4 00:41:45",
+    "transcript"
+   ],
+   [
+    "Y1 00:50:21",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "brain/topics/thumbnails#Thumbnails",
+    "brain"
+   ],
+   [
+    "XP6-thumbnail-format-updated",
+    "thumbnail-format-updated"
+   ],
+   [
+    "brain/topics/packaging#Do it now",
+    "brain"
+   ],
+   [
+    "L03-chat",
+    "chat"
+   ],
+   [
+    "US2 56:59",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA3 03:31",
+    "transcript"
+   ],
+   [
+    "GC3 32:07",
+    "transcript"
+   ],
+   [
+    "QA3 25:26",
+    "transcript"
+   ],
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/thumbnails#Thumbnails",
+    "brain"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "QA3 03:31",
+    "transcript"
+   ],
+   [
+    "brain/topics/packaging#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/titles#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/thumbnails#Thumbnails",
+    "brain"
+   ]
+  ]
+ },
+ "should I make shorts": {
+  "gold": [
+   "channel-strategy",
+   "algorithm-and-audience"
+  ],
+  "keyword": [
+   [
+    "brain/topics/algorithm-and-audience#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/titles#Titles",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Channel strategy",
+    "brain"
+   ],
+   [
+    "brain/topics/retention#Quotes",
+    "brain"
+   ],
+   [
+    "QA2 23:02",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "L01-chat",
+    "chat"
+   ],
+   [
+    "L01 52:55",
+    "transcript"
+   ],
+   [
+    "QA2 11:12",
+    "transcript"
+   ],
+   [
+    "Y2 01:24:56",
+    "transcript"
+   ],
+   [
+    "US2 1:24:55",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "Y2 01:24:56",
+    "transcript"
+   ],
+   [
+    "QA2 11:12",
+    "transcript"
+   ],
+   [
+    "L01 52:55",
+    "transcript"
+   ],
+   [
+    "QA2 13:39",
+    "transcript"
+   ],
+   [
+    "L01-chat",
+    "chat"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/algorithm-and-audience#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "Y2 01:24:56",
+    "transcript"
+   ],
+   [
+    "QA2 11:12",
+    "transcript"
+   ],
+   [
+    "L01 52:55",
+    "transcript"
+   ]
+  ]
+ },
+ "my channel views are dropping": {
+  "gold": [
+   "diagnosis",
+   "algorithm-and-audience"
+  ],
+  "keyword": [
+   [
+    "L02 1:01:58",
+    "transcript"
+   ],
+   [
+    "brain/topics/channel-strategy#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/diagnosis#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "US2-chat",
+    "chat"
+   ],
+   [
+    "US2-chat",
+    "chat"
+   ]
+  ],
+  "embedding": [
+   [
+    "brain/topics/algorithm-and-audience#Do it now",
+    "brain"
+   ],
+   [
+    "US2 1:16:33",
+    "transcript"
+   ],
+   [
+    "US2 1:06:54",
+    "transcript"
+   ],
+   [
+    "brain/checklists#Channel diagnosis (topics/diagnosis.md, topics/channel-strategy.md)",
+    "brain"
+   ],
+   [
+    "US1 38:54",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "brain/topics/algorithm-and-audience#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/checklists#Channel diagnosis (topics/diagnosis.md, topics/channel-strategy.md)",
+    "brain"
+   ],
+   [
+    "US2 1:06:54",
+    "transcript"
+   ],
+   [
+    "brain/topics/business#Examples",
+    "brain"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/algorithm-and-audience#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/checklists#Channel diagnosis (topics/diagnosis.md, topics/channel-strategy.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "brain/checklists#Idea (topics/ideas.md)",
+    "brain"
+   ]
+  ]
+ },
+ "how often should I upload": {
+  "gold": [
+   "channel-strategy"
+  ],
+  "keyword": [
+   [
+    "QA1 51:28",
+    "transcript"
+   ],
+   [
+    "brain/topics/business#Principles",
+    "brain"
+   ],
+   [
+    "L02 21:48",
+    "transcript"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "QA1 12:43",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "QA1-chat",
+    "chat"
+   ],
+   [
+    "QA1 52:41",
+    "transcript"
+   ],
+   [
+    "QA2-chat",
+    "chat"
+   ],
+   [
+    "QA1 12:43",
+    "transcript"
+   ],
+   [
+    "L01-chat",
+    "chat"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA1 51:28",
+    "transcript"
+   ],
+   [
+    "QA1 12:43",
+    "transcript"
+   ],
+   [
+    "QA1 52:41",
+    "transcript"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "QA1-chat",
+    "chat"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/ai-and-workflow#Do it now",
+    "brain"
+   ],
+   [
+    "QA1 12:43",
+    "transcript"
+   ],
+   [
+    "QA1 51:28",
+    "transcript"
+   ]
+  ]
+ },
+ "is it ok to copy another creator's thumbnail idea": {
+  "gold": [
+   "thumbnails",
+   "ideas"
+  ],
+  "keyword": [
+   [
+    "brain/checklists#Idea (topics/ideas.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/ideas#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/packaging#Examples",
+    "brain"
+   ],
+   [
+    "GC4 19:32",
+    "transcript"
+   ],
+   [
+    "XL2 18:42",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "XL1 25:31",
+    "transcript"
+   ],
+   [
+    "L03-chat",
+    "chat"
+   ],
+   [
+    "L03-chat",
+    "chat"
+   ],
+   [
+    "L04 43:08",
+    "transcript"
+   ],
+   [
+    "XL2 29:33",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "L04 43:08",
+    "transcript"
+   ],
+   [
+    "XL2 23:02",
+    "transcript"
+   ],
+   [
+    "XL1 35:30",
+    "transcript"
+   ],
+   [
+    "Y2 00:34:33",
+    "transcript"
+   ],
+   [
+    "XL2 25:13",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/titles#Do it now",
+    "brain"
+   ],
+   [
+    "L04 43:08",
+    "transcript"
+   ],
+   [
+    "XL2 23:02",
+    "transcript"
+   ],
+   [
+    "brain/checklists#Idea (topics/ideas.md)",
+    "brain"
+   ],
+   [
+    "XL1 35:30",
+    "transcript"
+   ]
+  ]
+ },
+ "how do I know if a video idea is good before I make it": {
+  "gold": [
+   "ideas",
+   "packaging"
+  ],
+  "keyword": [
+   [
+    "Y5 00:03:15",
+    "transcript"
+   ],
+   [
+    "Y4 00:40:45",
+    "transcript"
+   ],
+   [
+    "brain/topics/ideas#Principles",
+    "brain"
+   ],
+   [
+    "XL1 25:31",
+    "transcript"
+   ],
+   [
+    "Y4 00:59:58",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "GC2-chat",
+    "chat"
+   ],
+   [
+    "XL3 04:17",
+    "transcript"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "XL3 01:06",
+    "transcript"
+   ],
+   [
+    "L04 52:10",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "XL1 25:31",
+    "transcript"
+   ],
+   [
+    "brain/topics/ideas#Principles",
+    "brain"
+   ],
+   [
+    "L04 52:10",
+    "transcript"
+   ],
+   [
+    "brain/_hot#The rules he decides by",
+    "brain"
+   ],
+   [
+    "brain/checklists#Intro (topics/intros.md)",
+    "brain"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/ideas#Principles",
+    "brain"
+   ],
+   [
+    "brain/topics/ai-and-workflow#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "brain/checklists#Intro (topics/intros.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/ai-and-workflow#Do it now",
+    "brain"
+   ],
+   [
+    "brain/_hot#The rules he decides by",
+    "brain"
+   ]
+  ]
+ },
+ "my new video is doing worse than usual, should I change the thumbnail": {
+  "gold": [
+   "testing",
+   "diagnosis"
+  ],
+  "keyword": [
+   [
+    "QA1 21:14",
+    "transcript"
+   ],
+   [
+    "QA3 28:09",
+    "transcript"
+   ],
+   [
+    "L04 49:36",
+    "transcript"
+   ],
+   [
+    "brain/topics/testing#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "L04 57:29",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "QA3 28:09",
+    "transcript"
+   ],
+   [
+    "L04-chat",
+    "chat"
+   ],
+   [
+    "QA3 29:23",
+    "transcript"
+   ],
+   [
+    "QA2-chat",
+    "chat"
+   ],
+   [
+    "QA1-chat",
+    "chat"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA3 28:09",
+    "transcript"
+   ],
+   [
+    "QA3 29:23",
+    "transcript"
+   ],
+   [
+    "L04 57:29",
+    "transcript"
+   ],
+   [
+    "QA4 15:06",
+    "transcript"
+   ],
+   [
+    "QA3 26:45",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "QA3 28:09",
+    "transcript"
+   ],
+   [
+    "brain/topics/diagnosis#Principles",
+    "brain"
+   ],
+   [
+    "QA3 29:23",
+    "transcript"
+   ],
+   [
+    "L04 57:29",
+    "transcript"
+   ]
+  ]
+ },
+ "how long should my videos be": {
+  "gold": [
+   "channel-strategy",
+   "retention"
+  ],
+  "keyword": [
+   [
+    "brain/topics/intros#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "brain/topics/retention#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/algorithm-and-audience#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/algorithm-and-audience#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "Y1 01:55:10",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "L05 47:23",
+    "transcript"
+   ],
+   [
+    "US2 1:24:55",
+    "transcript"
+   ],
+   [
+    "QA4 49:42",
+    "transcript"
+   ],
+   [
+    "QA1-chat",
+    "chat"
+   ],
+   [
+    "US2 1:14:56",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "brain/topics/intros#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "QA4 49:42",
+    "transcript"
+   ],
+   [
+    "QA4-chat",
+    "chat"
+   ],
+   [
+    "L05 47:23",
+    "transcript"
+   ],
+   [
+    "L01-chat",
+    "chat"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/intros#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "brain/topics/diagnosis#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "QA4 49:42",
+    "transcript"
+   ],
+   [
+    "QA4-chat",
+    "chat"
+   ]
+  ]
+ },
+ "I want to change the topic of my channel": {
+  "gold": [
+   "channel-strategy"
+  ],
+  "keyword": [
+   [
+    "brain/topics/diagnosis#Diagnosis",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Examples",
+    "brain"
+   ],
+   [
+    "brain/checklists#Test or switch decision (topics/testing.md)",
+    "brain"
+   ],
+   [
+    "GC1 11:02",
+    "transcript"
+   ],
+   [
+    "QA2 34:45",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "brain/topics/channel-strategy#Do it now",
+    "brain"
+   ],
+   [
+    "Y1 01:25:54",
+    "transcript"
+   ],
+   [
+    "QA2 16:42",
+    "transcript"
+   ],
+   [
+    "Y3 01:04:16",
+    "transcript"
+   ],
+   [
+    "brain/topics/thumbnails#Do it now",
+    "brain"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA2 16:42",
+    "transcript"
+   ],
+   [
+    "brain/topics/channel-strategy#Do it now",
+    "brain"
+   ],
+   [
+    "QA2 15:01",
+    "transcript"
+   ],
+   [
+    "brain/checklists#Idea (topics/ideas.md)",
+    "brain"
+   ],
+   [
+    "US2 08:34",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/checklists#Idea (topics/ideas.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/channel-strategy#Principles",
+    "brain"
+   ],
+   [
+    "QA2 16:42",
+    "transcript"
+   ],
+   [
+    "QA2 15:01",
+    "transcript"
+   ]
+  ]
+ },
+ "how do I get brand deals": {
+  "gold": [
+   "business"
+  ],
+  "keyword": [
+   [
+    "brain/topics/business#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/business#Business",
+    "brain"
+   ],
+   [
+    "US1 1:20:36",
+    "transcript"
+   ],
+   [
+    "QA1-chat",
+    "chat"
+   ],
+   [
+    "US1 1:21:51",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "US1 1:21:51",
+    "transcript"
+   ],
+   [
+    "brain/topics/business#Do it now",
+    "brain"
+   ],
+   [
+    "US1 1:20:36",
+    "transcript"
+   ],
+   [
+    "QA5 43:27",
+    "transcript"
+   ],
+   [
+    "US1 1:19:22",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "US1 1:21:51",
+    "transcript"
+   ],
+   [
+    "US1 1:20:36",
+    "transcript"
+   ],
+   [
+    "QA1-chat",
+    "chat"
+   ],
+   [
+    "brain/topics/business#Do it now",
+    "brain"
+   ],
+   [
+    "US1 1:19:22",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/business#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/business#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/business#Principles",
+    "brain"
+   ],
+   [
+    "brain/topics/thumbnails#Thumbnail branding",
+    "brain"
+   ],
+   [
+    "brain/topics/business#Rules of thumb and numbers",
+    "brain"
+   ]
+  ]
+ },
+ "should I use ChatGPT to write my scripts": {
+  "gold": [
+   "ai-and-workflow",
+   "retention"
+  ],
+  "keyword": [
+   [
+    "QA5 21:17",
+    "transcript"
+   ],
+   [
+    "brain/topics/retention#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/ai-and-workflow#Do it now",
+    "brain"
+   ],
+   [
+    "L06 25:57",
+    "transcript"
+   ],
+   [
+    "L06 01:20",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "Y5 00:21:33",
+    "transcript"
+   ],
+   [
+    "US1 01:23",
+    "transcript"
+   ],
+   [
+    "QA5 40:25",
+    "transcript"
+   ],
+   [
+    "QA5 21:17",
+    "transcript"
+   ],
+   [
+    "XL4 04:07",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA5 21:17",
+    "transcript"
+   ],
+   [
+    "XL4 04:07",
+    "transcript"
+   ],
+   [
+    "brain/topics/titles#Do it now",
+    "brain"
+   ],
+   [
+    "QA1 06:07",
+    "transcript"
+   ],
+   [
+    "QA5 40:25",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/retention#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/ai-and-workflow#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/ai-and-workflow#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/intros#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/retention#Principles",
+    "brain"
+   ]
+  ]
+ },
+ "how do I get people to watch until the end": {
+  "gold": [
+   "retention"
+  ],
+  "keyword": [
+   [
+    "Y2 00:12:45",
+    "transcript"
+   ],
+   [
+    "Y1 02:28:15",
+    "transcript"
+   ],
+   [
+    "Y2 01:20:44",
+    "transcript"
+   ],
+   [
+    "L03-chat",
+    "chat"
+   ],
+   [
+    "L06 14:45",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "brain/topics/intros#Do it now",
+    "brain"
+   ],
+   [
+    "US1 45:53",
+    "transcript"
+   ],
+   [
+    "L05-chat",
+    "chat"
+   ],
+   [
+    "Y1 01:46:41",
+    "transcript"
+   ],
+   [
+    "US1 47:03",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA4 52:40",
+    "transcript"
+   ],
+   [
+    "brain/topics/retention#Principles",
+    "brain"
+   ],
+   [
+    "QA2 45:16",
+    "transcript"
+   ],
+   [
+    "Y1 01:42:28",
+    "transcript"
+   ],
+   [
+    "Y2 00:12:45",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/retention#Principles",
+    "brain"
+   ],
+   [
+    "QA4 52:40",
+    "transcript"
+   ],
+   [
+    "brain/topics/intros#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ]
+  ]
+ },
+ "how do I write a better title": {
+  "gold": [
+   "titles"
+  ],
+  "keyword": [
+   [
+    "brain/checklists#Title (topics/titles.md)",
+    "brain"
+   ],
+   [
+    "brain/checklists#Intro (topics/intros.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/packaging#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/titles#Quotes",
+    "brain"
+   ],
+   [
+    "brain/topics/intros#Do it now",
+    "brain"
+   ]
+  ],
+  "embedding": [
+   [
+    "brain/checklists#Title (topics/titles.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/titles#Do it now",
+    "brain"
+   ],
+   [
+    "Y1 01:32:28",
+    "transcript"
+   ],
+   [
+    "GC3 01:15",
+    "transcript"
+   ],
+   [
+    "brain/voice#Write like this checklist",
+    "brain"
+   ]
+  ],
+  "hybrid": [
+   [
+    "brain/checklists#Title (topics/titles.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/titles#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/packaging#Do it now",
+    "brain"
+   ],
+   [
+    "brain/voice#Write like this checklist",
+    "brain"
+   ],
+   [
+    "brain/topics/titles#Quotes",
+    "brain"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/checklists#Title (topics/titles.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/packaging#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/ideas#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/titles#Do it now",
+    "brain"
+   ],
+   [
+    "brain/checklists#Intro (topics/intros.md)",
+    "brain"
+   ]
+  ]
+ },
+ "do subscribers still matter": {
+  "gold": [
+   "algorithm-and-audience"
+  ],
+  "keyword": [
+   [
+    "brain/topics/business#Principles",
+    "brain"
+   ],
+   [
+    "QA1 40:01",
+    "transcript"
+   ],
+   [
+    "L02-chat",
+    "chat"
+   ],
+   [
+    "QA1 38:12",
+    "transcript"
+   ],
+   [
+    "QA3 21:34",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "L01-chat",
+    "chat"
+   ],
+   [
+    "QA1 38:12",
+    "transcript"
+   ],
+   [
+    "L02-chat",
+    "chat"
+   ],
+   [
+    "QA1 41:30",
+    "transcript"
+   ],
+   [
+    "QA1 40:01",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "QA1 38:12",
+    "transcript"
+   ],
+   [
+    "L02-chat",
+    "chat"
+   ],
+   [
+    "QA1 40:01",
+    "transcript"
+   ],
+   [
+    "QA1 41:30",
+    "transcript"
+   ],
+   [
+    "Y1 00:18:39",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/business#Principles",
+    "brain"
+   ],
+   [
+    "brain/topics/algorithm-and-audience#Principles",
+    "brain"
+   ],
+   [
+    "QA1 38:12",
+    "transcript"
+   ],
+   [
+    "QA1 40:01",
+    "transcript"
+   ],
+   [
+    "L02-chat",
+    "chat"
+   ]
+  ]
+ },
+ "how do I figure out who my viewers are": {
+  "gold": [
+   "algorithm-and-audience"
+  ],
+  "keyword": [
+   [
+    "brain/topics/titles#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "Y4 00:51:28",
+    "transcript"
+   ],
+   [
+    "Y4 00:12:42",
+    "transcript"
+   ],
+   [
+    "L04 38:05",
+    "transcript"
+   ],
+   [
+    "L00 28:57",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "L01-chat",
+    "chat"
+   ],
+   [
+    "brain/topics/algorithm-and-audience#Do it now",
+    "brain"
+   ],
+   [
+    "L01 34:31",
+    "transcript"
+   ],
+   [
+    "L01 35:51",
+    "transcript"
+   ],
+   [
+    "L01 04:34",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "L01 34:31",
+    "transcript"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "Y3 00:57:03",
+    "transcript"
+   ],
+   [
+    "brain/topics/titles#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "L01-chat",
+    "chat"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ],
+   [
+    "L01 34:31",
+    "transcript"
+   ],
+   [
+    "brain/topics/titles#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "brain/topics/algorithm-and-audience#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/ideas#Do it now",
+    "brain"
+   ]
+  ]
+ },
+ "the middle of my video feels boring": {
+  "gold": [
+   "retention"
+  ],
+  "keyword": [
+   [
+    "L03 12:35",
+    "transcript"
+   ],
+   [
+    "brain/checklists#Retention plan (topics/retention.md)",
+    "brain"
+   ],
+   [
+    "GC5 05:19",
+    "transcript"
+   ],
+   [
+    "Y3 01:31:44",
+    "transcript"
+   ],
+   [
+    "brain/topics/packaging#Principles",
+    "brain"
+   ]
+  ],
+  "embedding": [
+   [
+    "US1 38:54",
+    "transcript"
+   ],
+   [
+    "US2 1:16:33",
+    "transcript"
+   ],
+   [
+    "US1 45:53",
+    "transcript"
+   ],
+   [
+    "US1 26:03",
+    "transcript"
+   ],
+   [
+    "brain/checklists#Intro (topics/intros.md)",
+    "brain"
+   ]
+  ],
+  "hybrid": [
+   [
+    "L05 49:43",
+    "transcript"
+   ],
+   [
+    "L03 12:35",
+    "transcript"
+   ],
+   [
+    "US1 38:54",
+    "transcript"
+   ],
+   [
+    "brain/checklists#Retention plan (topics/retention.md)",
+    "brain"
+   ],
+   [
+    "US2 1:16:33",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/packaging#Principles",
+    "brain"
+   ],
+   [
+    "brain/topics/retention#Principles",
+    "brain"
+   ],
+   [
+    "brain/checklists#Retention plan (topics/retention.md)",
+    "brain"
+   ],
+   [
+    "brain/checklists#Thumbnail (topics/thumbnails.md)",
+    "brain"
+   ],
+   [
+    "brain/topics/packaging#Mistakes he calls out",
+    "brain"
+   ]
+  ]
+ },
+ "should my face be in the thumbnail": {
+  "gold": [
+   "thumbnails"
+  ],
+  "keyword": [
+   [
+    "brain/topics/thumbnails#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/thumbnails#Thumbnail branding",
+    "brain"
+   ],
+   [
+    "US2 04:17",
+    "transcript"
+   ],
+   [
+    "QA4 32:30",
+    "transcript"
+   ],
+   [
+    "US2 05:29",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "XP6-thumbnail-format-updated",
+    "thumbnail-format-updated"
+   ],
+   [
+    "US2 04:17",
+    "transcript"
+   ],
+   [
+    "QA3 51:40",
+    "transcript"
+   ],
+   [
+    "QA4 32:30",
+    "transcript"
+   ],
+   [
+    "QA3 07:43",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "US2 04:17",
+    "transcript"
+   ],
+   [
+    "XP6-thumbnail-format-updated",
+    "thumbnail-format-updated"
+   ],
+   [
+    "QA4 32:30",
+    "transcript"
+   ],
+   [
+    "QA3 51:40",
+    "transcript"
+   ],
+   [
+    "QA4-chat",
+    "chat"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/thumbnails#Mistakes he calls out",
+    "brain"
+   ],
+   [
+    "brain/topics/thumbnails#Thumbnail branding",
+    "brain"
+   ],
+   [
+    "US2 04:17",
+    "transcript"
+   ],
+   [
+    "brain/topics/thumbnails#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "XP6-thumbnail-format-updated",
+    "thumbnail-format-updated"
+   ]
+  ]
+ },
+ "how do I sell my course from my videos": {
+  "gold": [
+   "business"
+  ],
+  "keyword": [
+   [
+    "Y4 00:20:30",
+    "transcript"
+   ],
+   [
+    "US1 15:43",
+    "transcript"
+   ],
+   [
+    "brain/topics/algorithm-and-audience#Rules of thumb and numbers",
+    "brain"
+   ],
+   [
+    "US1 16:54",
+    "transcript"
+   ],
+   [
+    "brain/_hot#Where this lens misfires",
+    "brain"
+   ]
+  ],
+  "embedding": [
+   [
+    "brain/topics/business#Do it now",
+    "brain"
+   ],
+   [
+    "US1 18:07",
+    "transcript"
+   ],
+   [
+    "US1 15:43",
+    "transcript"
+   ],
+   [
+    "US2 53:03",
+    "transcript"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ]
+  ],
+  "hybrid": [
+   [
+    "US1 15:43",
+    "transcript"
+   ],
+   [
+    "brain/topics/business#Do it now",
+    "brain"
+   ],
+   [
+    "US1 18:07",
+    "transcript"
+   ],
+   [
+    "Y4 00:20:30",
+    "transcript"
+   ],
+   [
+    "US1 11:59",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "brain/topics/business#Do it now",
+    "brain"
+   ],
+   [
+    "US1 15:43",
+    "transcript"
+   ],
+   [
+    "US1 18:07",
+    "transcript"
+   ],
+   [
+    "Y4 00:20:30",
+    "transcript"
+   ],
+   [
+    "US1 11:59",
+    "transcript"
+   ]
+  ]
+ },
+ "a competitor's video went viral, can I make the same one": {
+  "gold": [
+   "ideas"
+  ],
+  "keyword": [
+   [
+    "GC2 31:39",
+    "transcript"
+   ],
+   [
+    "Y1 02:22:24",
+    "transcript"
+   ],
+   [
+    "Y4 00:52:27",
+    "transcript"
+   ],
+   [
+    "Y1 00:49:22",
+    "transcript"
+   ],
+   [
+    "Y4 00:48:15",
+    "transcript"
+   ]
+  ],
+  "embedding": [
+   [
+    "Y1 00:34:38",
+    "transcript"
+   ],
+   [
+    "brain/topics/thumbnails#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "Y4 00:47:11",
+    "transcript"
+   ],
+   [
+    "Y3 00:58:10",
+    "transcript"
+   ]
+  ],
+  "hybrid": [
+   [
+    "Y1 00:34:38",
+    "transcript"
+   ],
+   [
+    "US2-chat",
+    "chat"
+   ],
+   [
+    "Y1 02:34:34",
+    "transcript"
+   ],
+   [
+    "GC2 31:39",
+    "transcript"
+   ],
+   [
+    "Y1 02:22:24",
+    "transcript"
+   ]
+  ],
+  "hybrid+": [
+   [
+    "Y1 00:34:38",
+    "transcript"
+   ],
+   [
+    "brain/topics/testing#Do it now",
+    "brain"
+   ],
+   [
+    "brain/topics/diagnosis#Edge cases and team takes",
+    "brain"
+   ],
+   [
+    "Y1 02:34:34",
+    "transcript"
+   ],
+   [
+    "brain/topics/diagnosis#Do it now",
+    "brain"
+   ]
+  ]
+ }
+}
