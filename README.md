@@ -62,6 +62,15 @@ ln -s ~/paddy-brain/skill ~/.claude/skills/paddy
 
 Claude Desktop: add the same command to `claude_desktop_config.json` under `mcpServers`.
 
+Codex (CLI or the ChatGPT app's Codex, any model such as GPT-6.2 Astra):
+
+```bash
+codex mcp add paddy-brain -- uv run --script ~/paddy-brain/mcp/server.py
+ln -s ~/paddy-brain/skill ~/.codex/skills/paddy
+```
+
+Then ask in Codex ("use the paddy skill: ...") or call the tools directly. Inside the repo, Codex also reads `AGENTS.md`.
+
 ## Optional: YouTube data
 
 Not needed for advice. When someone does give a channel, Paddy's workflows can run on its numbers: your channel's average views, your 2x outliers, competitors' 3x+ outliers from the last year, and whether an idea has already been made. Three tools fetch them:
