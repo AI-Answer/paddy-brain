@@ -8,7 +8,7 @@ The intro is the first 30 to 60 seconds, and it decides whether the rest of the 
 
 1. **Start from the idea, title and thumbnail.** Know the promise the click made. Paddy's workflow starts there (L05 41:05).
 2. **Pick the context and the intrigue.** Ask what the viewer must know right now, and what is the most intriguing reason to keep watching (L05 41:05; L05 18:34). Everything else waits (see Principles).
-3. **Write three to five intros.** Sometimes ten. If you only write one, write two (L05 41:05). Paddy's advice is to give yourself one to two hours for the intro, then ship one (QA5 19:49).
+3. **Write three to five intros.** Sometimes ten. If you only write one, write two (L05 41:05; GC6 21:18). Paddy's advice is to give yourself one to two hours for the intro, then ship one (QA5 19:49).
 4. **Record them on a phone and play them back.** Or send them out for feedback (L05 41:05). Listen for the one that hooks you best (Y6 03:35).
 5. **Fully record and edit the best one or two, then decide in the edit** (L05 41:05). Done when one intro is cut into the video.
 6. **Check the first 10 seconds.** Ask whether the viewer feels they made the right decision (L05 15:05). Done when the promise is confirmed in that window.
@@ -20,11 +20,12 @@ The intro is the first 30 to 60 seconds, and it decides whether the rest of the 
 - **Deliver on the promise.** Confirm the click within the first 5 to 10 seconds, visually or verbally, or both (L05 14:26; QA4 31:17). Paddy's reason: a viewer who does not see what they clicked for is gone (Y1 1:46:04). Do not repeat the title word for word (QA4 31:17).
 - **Share only the necessary context.** Drip-feed the rest later: who you are, what you own, your history (Y1 1:49:27; L05 15:53). Creators often front-load everything because they feel insecure (L05 15:53).
 - **Flow seamlessly.** The best intros do not feel like intros (L05 20:07). Use a bridging sentence into the first action, such as a "starting with" line (L05 21:32; US1 50:52). A student reported better first-30-second retention after switching to that kind of bridge (US1-chat).
-- **Roadmap.** Let the viewer roughly know where the video is going, without listing every step (L05 18:34). Even with no formal intro, the viewer should know the direction by one to three minutes in (QA5 03:24).
+- **Roadmap.** Let the viewer roughly know where the video is going, without listing every step (L05 18:34). Name the structure, as in "this is my three-step playbook", so the viewer commits to it (GC6 17:40). Even with no formal intro, the viewer should know the direction by one to three minutes in (QA5 03:24).
 - **Time to action.** Paddy's pseudo-metric: how long until the video delivers the value the viewer clicked for. He likes 15 to 40 seconds (L05 45:59; L05 46:41).
 - **Spend more time here.** Give the first minute about 20% of your edit time, which is about two hours of a 10-hour video (L05 42:12; L05 44:07). The first 30 seconds of an edit set how the viewer reads the rest (Y2 1:19:16).
 - **Intrigue the sceptic.** Viewers often think they know the answer. Challenge that assumption, then give an intrigue line (GC5 11:21; Y6 04:35).
 - **Length.** Most client intros run 10 to 30 seconds, and rarely over 40. Longer is fine only if the extra time justifies itself (L05 35:50; QA5 25:11).
+- **Size the prize.** Put the outcome and the size of the gain in the first lines, with a number if you have one. Paddy's mortgage example: the difference between a 5% and a 7% rate, and what it saves, then a client proof point (GC6 17:02).
 
 **Four formats** fit inside the formula (L05 23:19): statement plus intrigue, question plus promised answer, analogy or story, and immediate action followed by context. Paddy says there are 20 to 30 formats, and some will not fit a given video (L05 33:16). Pick the one that fits the content.
 

@@ -18,7 +18,7 @@ This job is deciding where your hours go, where AI helps, and how to keep a chan
 
 6. **Intro in versions.** Write three or four intros, record them on a phone, play them back, and pick one or two to fully record (Y5 03:44, L05 41:05). Give yourself one to two hours, then ship one (QA5 19:49). Done when one intro is shot.
 
-7. **Use AI for feedback and options, not the first draft.** Paste your intro, ask what to change, ask for alternates, or give the idea and your intro formulas and ask for four or five versions (QA5 21:17). Done when you have kept the lines you wrote and used AI only for the options.
+7. **Use AI for feedback and options, not the first draft.** Paste your intro, ask what to change, ask for alternates, or give the idea and your intro formulas and ask for four or five versions (QA5 21:17; GC6 22:28). Done when you have kept the lines you wrote and used AI only for the options.
 
 8. **Keep cadence steady.** Post on a set rhythm and improve one small thing each video (Y3 1:13:25). Change cadence in steps, not a switch (QA1 20:34). Done when the next four uploads have a planned date.
 
@@ -30,6 +30,7 @@ This job is deciding where your hours go, where AI helps, and how to keep a chan
 - **The gap between top creators and beginners is pre-production.** Top creators spend far more time planning before they make content (Y4 30:41).
 - **AI enhances, it does not replace.** The question is what AI cannot copy (QA1 03:55). Paddy says the last part of good writing is still human (Y1 2:16:52).
 - **A human moat.** Lean on what AI does poorly: outdoor shooting, hand-drawn or printed visuals, personal experience and proof (QA1 07:29, QA5 31:17).
+- **Looking human is an edge.** Trust and authenticity matter more each month, so not using AI, or not appearing to, is becoming a competitive advantage (GC6 24:55).
 - **Flops are data.** A flop curve means the core, casual and new viewers were not interested. Flops happen to everyone every week (GC1 17:51). Look at the worst videos too (QA3-chat, Romain).
 - **Process beats outcome.** Pick a cadence, follow the process, publish for a year, and treat posting as the output you control (US2 1:15:45).
 - **Do not game signals.** Do not chase likes or shares. Ask what raises or lowers satisfaction, then do more of the first and less of the second (QA1 33:47).
@@ -61,13 +62,16 @@ This job is deciding where your hours go, where AI helps, and how to keep a chan
 - **Comparing with the big names.** The algorithm shows you creators who got views, not the ones with 100-200 videos and no views (US2 1:18:57).
 - **Writing polished script language.** Corporate phrasing now reads as AI-written. Use human phrasing, pauses and asides (QA1 06:07).
 - **Scripts with no human texture.** Scripts without fillers, pauses or personal asides read as AI. Discourse markers like "I mean, come on" are what make a script feel human (QA5 33:29).
+- **Scripts that feel AI, even when hand-written.** Judge the feel, not the method: "I'm not saying it is AI. I'm saying it feels AI." (GC6 25:36)
+- **AI summaries that land every point.** AI restates each point and avoids a stance. Cut the recap and take a position (GC6 26:35; GC6 27:27).
 
 ## Edge cases and team takes
 
 - **Faceless channels.** Same intro rules. Put more effort into the script, use "statement plus intrigue", and add personality so it does not feel AI-written (QA5 39:50).
 - **Education and video essays.** These are the most exposed to AI. The human answer is proof points and experience (QA5 31:17).
 - **Small channels.** Do not over-analyse retention on a 600-view video. Consistency and volume matter first (US1 40:52).
-- **Team on AI (Romain).** Use AI for research, brainstorming, finding tangents and flagging boring sections, not for the final script (QA5-chat). The team does not rely on YouTube's own AI features yet (QA1-chat).
+- **Team on AI (Romain).** Use AI for research, brainstorming, finding tangents and flagging boring sections, not for the final script (QA5-chat). The team does not rely on YouTube's own AI features yet (QA1-chat). Mike Uhlinger (student): AI is more useful for sparking angles than for the hook itself (GC6-chat).
+- **Skeleton drafts with AI (Paddy).** A project loaded with past skeletons can draft a one-page skeleton from a voice note, to test an idea quickly. It does not replace writing your own (GC6 23:04).
 - **Team on tools.** Romain: title score tools are worth zero (L03-chat). He previews thumbnails with thumbsup.tv (QA3-chat). The team uses YouTube Studio's native test, not third-party A/B tools (L04-chat). Paddy also says title SEO scores and optimisers are nonsense (L03 27:19).
 - **Thumbnail AI.** Paddy uses Photoshop, says Canva is fine, and says AI use in thumbnails is not against YouTube's terms (Y3 1:01:07). A team member's brief workflow: collect references, rough design in Canva, very specific prompts with reference images, then tweaks. The first AI result is usually too busy and too AI-looking (XL4 00:00, XL4 14:28, speaker unclear). Paddy calls AI concepts a base for a real shoot (Y5 26:56).
 - **Thumbnail brand.** Arnav: a brand takes reps, not time. He estimates a fifth of the time with Paddy's learnings (XL2 26:19).

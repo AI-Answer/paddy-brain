@@ -1,6 +1,6 @@
 # Paddy Brain
 
-YouTube advice the way Paddy Galloway teaches it, for anyone who asks. A cited knowledge base built from the full Creator Accelerator course (Cohort 11, 2026: 7 lectures, 5 Q&As, 5 group coaching calls, 2 Ultimate Sessions, bonus looms and pages) plus 7 public talks, organised by the job (ideas, packaging, intros, retention, testing, strategy...) and served to Claude through an MCP server and a `/paddy` skill. No channel or setup needed to get advice; real channel data is an optional add-on.
+YouTube advice the way Paddy Galloway teaches it, for anyone who asks. A cited knowledge base built from the full Creator Accelerator course (Cohort 11, 2026: 7 lectures, 5 Q&As, 6 group coaching calls, 2 Ultimate Sessions, bonus looms and pages) plus 7 public talks, organised by the job (ideas, packaging, intros, retention, testing, strategy...) and served to Claude through an MCP server and a `/paddy` skill. No channel or setup needed to get advice; real channel data is an optional add-on.
 
 **Private.** The course is paid material. Use it to give advice; never publish transcripts or long excerpts.
 
@@ -39,7 +39,7 @@ sources/
   course/<ID>/       transcript (primary), chat (team answers), page (team posts), notes (AI summary, map only)
   public/Y1-Y7       public talks and interviews (2024-2025)
 build/
-  extract/B1-B11     per-source extractions the brain was synthesised from
+  extract/B1-B12     per-source extractions the brain was synthesised from
   *_PROMPT.md        the prompts used, for rebuilding or adding sessions
 mcp/server.py        MCP server (stdio). Knowledge: start_here, read_brain, search, get_source, list_sources.
                      YouTube data: channel_stats, find_outliers, youtube_search (mcp/yt_data.py).
@@ -48,7 +48,7 @@ skill/SKILL.md       the /paddy skill
 scripts/             import_sources.py, strip_chat_duplicates.py, check_quotes.py
 ```
 
-Every claim is cited to a session and timestamp, like `(L04 48:25)` = Week 4 lecture at 48:25. Session ids: `L00-L06` lectures, `QA1-QA5` Q&A, `GC1-GC5` group coaching, `US1-US2` Ultimate Sessions, `XL` bonus looms, `XP` bonus pages, `Y1-Y7` public talks. Team members (Romain, Raph, Dom, Arnav) are labelled when the view is theirs, not Paddy's.
+Every claim is cited to a session and timestamp, like `(L04 48:25)` = Week 4 lecture at 48:25. Session ids: `L00-L06` lectures, `QA1-QA5` Q&A, `GC1-GC6` group coaching, `US1-US2` Ultimate Sessions, `XL` bonus looms, `XP` bonus pages, `Y1-Y7` public talks. Team members (Romain, Raph, Dom, Arnav) are labelled when the view is theirs, not Paddy's.
 
 ## Install
 

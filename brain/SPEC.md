@@ -11,7 +11,7 @@ How the Paddy brain is built, so extraction, synthesis and future refreshes stay
 3. **chat** (`<ID>-chat`): summarised answers to student questions, almost always by team members (Romain, Raph, Dom, Arnav, Brittany, Jordan), not Paddy. Cite as the team member's view.
 4. **notes** (`<ID>-notes`): AI summaries of a session. A map to find things. Never cite as evidence or quote.
 
-Course: Paddy Galloway's Creator Accelerator, Cohort 11 (2026). Session ids: `L00`-`L06` lectures (week 0-6), `QA1`-`QA5` Friday Q&A, `GC1`-`GC5` Wednesday group coaching, `US1`-`US2` Ultimate Sessions (live channel diagnosis), `XL1`-`XL5` bonus looms, `XP1`-`XP6` bonus pages, `XS1`-`XS5` executive summaries, `ST1`-`ST3` onboarding. `Y1`-`Y7` are public YouTube talks and interviews (2024-2025), used to confirm or contrast the course.
+Course: Paddy Galloway's Creator Accelerator, Cohort 11 (2026). Session ids: `L00`-`L06` lectures (week 0-6), `QA1`-`QA5` Friday Q&A, `GC1`-`GC6` Wednesday group coaching, `US1`-`US2` Ultimate Sessions (live channel diagnosis), `XL1`-`XL5` bonus looms, `XP1`-`XP6` bonus pages, `XS1`-`XS5` executive summaries, `ST1`-`ST3` onboarding. `Y1`-`Y7` are public YouTube talks and interviews (2024-2025), used to confirm or contrast the course.
 
 Transcripts have no speaker labels. Attribute by context: Paddy runs lectures and most Q&A; Romain co-hosts Q&A; team members (Dom, Arnav, Raph, Romain) run some looms and segments. When unsure, write `speaker: unclear`.
 

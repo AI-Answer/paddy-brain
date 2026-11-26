@@ -150,3 +150,27 @@ Test: thumbnails A (preferred) / B / C, title:
 At 24-48 h: actual rank __  vs expectation: above / at / under  -> action (testing.md scenarios)
 Learning:
 ```
+
+## 9. AI hook / intro writer project (GC6-project-files)
+
+A project for Claude, ChatGPT or Gemini. Paddy said he would share it in the replay comments (GC6 21:56). The project file names no author. Paste its instructions as project instructions, then send one message per video.
+
+Upload two sets of intros:
+- **Your top performers**: your own intros that retained well. They set the voice, pace, sentence length and energy. Match them.
+- **Reference intros**: other creators' intros you find structurally interesting. Take the mechanism, sequencing and tension devices, never the phrasing or personality.
+
+Steps:
+1. Diagnose the premise: the one promise, and what makes someone care in the first 5 seconds.
+2. Critique the draft hook in 3-4 blunt bullets. No compliment sandwich.
+3. Write 8 hooks.
+
+Rules for the hooks:
+- Each hook uses a different mechanism: cold open mid-action, contradiction of an assumption, stakes, personal cost, unanswered question, proof-of-concept demo, credential-then-subvert, negative framing.
+- Written to be spoken. Short sentences, contractions. No "in this video", no "hey guys", no restating the title.
+- 40-90 words each (about 15-35 seconds). The first sentence must earn the second. Promise only what the video can deliver. Note a B-roll need in one line.
+
+Output per hook: name, the hook as spoken, why it works, what it derives from, risk. Close with "My pick": one hook and why, plus the one-line fix to the draft.
+
+Per message: PREMISE, TITLE + THUMBNAIL, MY DRAFT HOOK, CONTEXT (length, cold-open footage, constraints).
+
+The same file holds a second project, a skeleton writer. It turns a rough voice-note idea into a one-page beat skeleton (no scripts), picks one of five storytelling structures, and lists the promise, payoff, 5-8 beats, re-hooks, open loops, weakest point and an alternative structure. It learns beat rhythm from the creator's top transcripts and sequencing from reference transcripts.

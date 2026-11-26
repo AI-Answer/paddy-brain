@@ -81,6 +81,11 @@ Trust order: **transcript** (what was said, primary) > **page** (course team pos
 | GC5-notes | Week 05 - Group Coaching | group coaching | notes | 2461 | sources/course/GC5/notes.md |
 | GC5 | Week 05 - Group Coaching | group coaching | transcript | 5058 | sources/course/GC5/transcript.md |
 | GC5-chat | Week 05 - Group Coaching | group coaching | chat | 6305 | sources/course/GC5/chat.md |
+| GC6-page | Week 06 - Group Coaching | group coaching | page | 71 | sources/course/GC6/page.md |
+| GC6-project-files | Week 06 - Group Coaching | group coaching | project-files | 898 | sources/course/GC6/project-files.md |
+| GC6-notes | Week 06 - Group Coaching | group coaching | notes | 2547 | sources/course/GC6/notes.md |
+| GC6 | Week 06 - Group Coaching | group coaching | transcript | 5948 | sources/course/GC6/transcript.md |
+| GC6-chat | Week 06 - Group Coaching | group coaching | chat | 8881 | sources/course/GC6/chat.md |
 | US1-page | Ultimate Session 1 | ultimate session (channel diagnosis q&a) | page | 51 | sources/course/US1/page.md |
 | US1-notes | Ultimate Session 1 | ultimate session (channel diagnosis q&a) | notes | 2201 | sources/course/US1/notes.md |
 | US1 | Ultimate Session 1 | ultimate session (channel diagnosis q&a) | transcript | 16300 | sources/course/US1/transcript.md |

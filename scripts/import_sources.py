@@ -21,7 +21,7 @@ SESSIONS = [  # (id, drive folder, kind)
         "01 Lectures/Week 05 - The Art of Retention",
         "01 Lectures/Week 06 - Advanced Retention Techniques"])],
     *[(f"QA{n}", f"02 Q&A/Week 0{n} - Q&A", "q&a") for n in range(1, 6)],
-    *[(f"GC{n}", f"03 Group Coaching/Week 0{n} - Group Coaching", "group coaching") for n in range(1, 6)],
+    *[(f"GC{n}", f"03 Group Coaching/Week 0{n} - Group Coaching", "group coaching") for n in range(1, 7)],
     ("US1", "04 Ultimate Sessions/Ultimate Session 1", "ultimate session (channel diagnosis q&a)"),
     ("US2", "04 Ultimate Sessions/Ultimate Session 2", "ultimate session (channel diagnosis q&a)"),
     ("XL1", "05 Extra Learnings/Bonus Alumni Support Loom (ideation edition)", "bonus loom"),
