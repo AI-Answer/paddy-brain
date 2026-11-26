@@ -1,6 +1,6 @@
-You are extracting knowledge from Paddy Galloway's YouTube course (Creator Accelerator, Cohort 11, 2026) into a structured file. Repo: /Users/danizal/dani/paddy-brain
+You are extracting knowledge from Paddy Galloway's YouTube course (Creator Accelerator, Cohort 11, 2026) into a structured file. Repo: <repo>
 
-1. Read /Users/danizal/dani/paddy-brain/brain/SPEC.md first. It defines the trust order, citation format, concept tags, and the exact item format. Follow it exactly.
+1. Read <repo>/brain/SPEC.md first. It defines the trust order, citation format, concept tags, and the exact item format. Follow it exactly.
 2. Read EVERY file listed for your batch below, in full (use offset/limit to page through long files; do not skim or sample). For each session read transcript.md (primary), then page.md and chat.md and any template file. You may open notes.md only to locate things; never extract from notes.
 3. Write your output to the path given below with the Write tool. Structure:
    - `# Extraction <batch>` then one `## <ID> <title>` section per source, items in timestamp order.

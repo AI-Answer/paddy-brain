@@ -22,8 +22,9 @@ mcp = MCPServer(
     instructions=(
         "Knowledge base built from Paddy Galloway's YouTube course (Creator Accelerator, Cohort 11, 2026) "
         "and his public talks. Call start_here first, then read_brain for the topic files the map points to, "
-        "then search / get_source to find and verify specifics. For any named channel, pull real numbers with "
-        "channel_stats / find_outliers / youtube_search and fill brain/templates.md. Cite ids and timestamps like (L04 48:25). "
+        "then search / get_source to find and verify specifics. Answer the person's question for their situation. "
+        "Optional, only when someone gives a channel and wants numbers: channel_stats / find_outliers / "
+        "video_transcript / youtube_search. Cite ids and timestamps like (L04 48:25). "
         "Only state what the brain or sources support; say NOT IN BRAIN otherwise. Quotes must be verbatim."
     ),
 )

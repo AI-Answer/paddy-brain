@@ -1,12 +1,12 @@
-You are writing topic files for the Paddy Brain: a knowledge base built from Paddy Galloway's YouTube course (Creator Accelerator, Cohort 11, 2026) and his public talks. Repo: /Users/danizal/dani/paddy-brain
+You are writing topic files for the Paddy Brain: a knowledge base built from Paddy Galloway's YouTube course (Creator Accelerator, Cohort 11, 2026) and his public talks. Repo: <repo>
 
-Read first: /Users/danizal/dani/paddy-brain/brain/SPEC.md (trust order, citation format, topic file layout).
+Read first: <repo>/brain/SPEC.md (trust order, citation format, topic file layout).
 
-Input: the extraction files in /Users/danizal/dani/paddy-brain/build/extract/ (B1-B9 = course, B10-B11 = public talks). Each item is `### <ID> <timestamp> | <tags> | <type> | speaker: <name>` then Claim / Detail / Quote. Find your items with grep on the tags listed for each topic (an item can carry several tags; also grep key terms, since tagging is imperfect). Read all matching items, not a sample.
+Input: the extraction files in <repo>/build/extract/ (B1-B9 = course, B10-B11 = public talks). Each item is `### <ID> <timestamp> | <tags> | <type> | speaker: <name>` then Claim / Detail / Quote. Find your items with grep on the tags listed for each topic (an item can carry several tags; also grep key terms, since tagging is imperfect). Read all matching items, not a sample.
 
-The person using this is a founder who runs YouTube channels and wants to DO the work: develop ideas, package videos, write intros, plan retention, read results. The files must be useful while working, natural to read, and not bloated.
+The people using this are creators who want advice they can act on and help doing the work: develop ideas, package videos, write intros, plan retention, read results. The files must be useful while working, natural to read, and not bloated.
 
-Write each topic file to /Users/danizal/dani/paddy-brain/brain/topics/<topic>.md:
+Write each topic file to <repo>/brain/topics/<topic>.md:
 
 ```
 # <Topic title>
@@ -40,6 +40,6 @@ Rules:
 - Plain English, short sentences, no em dashes, no hype, no filler intros.
 - Use the corrected names from the extractions' glossary candidates (Paddy not Patty, Romain not Roman when the person is clear).
 
-When done, verify the quotes you used: run `python3 /Users/danizal/dani/paddy-brain/scripts/check_quotes.py /Users/danizal/dani/paddy-brain/brain/topics/<your files>` and fix or remove every quote it reports as NOT FOUND (re-check against the transcript under sources/).
+When done, verify the quotes you used: run `python3 <repo>/scripts/check_quotes.py <repo>/brain/topics/<your files>` and fix or remove every quote it reports as NOT FOUND (re-check against the transcript under sources/).
 
 Reply with a short report (under 120 words): files written, word count each, quotes kept, anything thin or contradictory you noticed.

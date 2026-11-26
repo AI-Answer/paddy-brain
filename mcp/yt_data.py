@@ -1,8 +1,8 @@
 """YouTube data for the Paddy workflows: channel averages, outliers, and "has this been made".
 
 Two backends, same output:
-- YouTube Data API when YOUTUBE_API_KEY is set (environment, or a .env in PADDY_ENV_FILE, the repo root or
-  ~/dani/.env). Fast. Quota (10,000 units/day free): channel_stats ~3-5 units, find_outliers ~3-5 per channel,
+- YouTube Data API when YOUTUBE_API_KEY is set (environment, or a .env file at PADDY_ENV_FILE or the repo root).
+  Fast. Quota (10,000 units/day free): channel_stats ~3-5 units, find_outliers ~3-5 per channel,
   search ~101 per query.
 - yt-dlp otherwise (must be on PATH). No key, slower: about 3 s per 5 videos, run 6 at a time.
 """
@@ -22,7 +22,7 @@ class YTError(Exception):
 def api_key():
     if os.environ.get("YOUTUBE_API_KEY", "").strip():
         return os.environ["YOUTUBE_API_KEY"].strip()
-    for path in (os.environ.get("PADDY_ENV_FILE"), os.path.join(ROOT, ".env"), os.path.expanduser("~/dani/.env")):
+    for path in (os.environ.get("PADDY_ENV_FILE"), os.path.join(ROOT, ".env")):
         if path and os.path.exists(path):
             m = re.search(r"(?m)^[ \t]*(?:export[ \t]+)?YOUTUBE_API_KEY[ \t]*=[ \t]*['\"]?([^'\"\s#]+)", open(path).read())
             if m:
@@ -35,7 +35,7 @@ def backend():
         return "YouTube Data API"
     if shutil.which("yt-dlp"):
         return "yt-dlp (no API key; slower)"
-    raise YTError("No YOUTUBE_API_KEY and no yt-dlp on PATH. Add a key to ~/dani/.env or install yt-dlp.")
+    raise YTError("No YOUTUBE_API_KEY and no yt-dlp on PATH. Set YOUTUBE_API_KEY (see README) or install yt-dlp.")
 
 
 BLOCKED = ("YouTube is rate-limiting this machine (HTTP 429 / 'confirm you're not a bot'), usually after many "
