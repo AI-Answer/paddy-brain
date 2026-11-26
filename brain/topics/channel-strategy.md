@@ -1,5 +1,7 @@
 # Channel strategy
 
+Use for: picking a niche, what the channel should be about, changing topic or pivoting, starting a second channel, how often to post, video length, experiments, Shorts vs long form, plateaus.
+
 This job decides what a channel should make and how it should change over time. Paddy's one-page version is audience, overlap, quality and frequency, and only then ideas (GC2 02:47). If you brainstorm before those four are set, you get ideas for a different channel (GC2 02:47). Shorts placement and content buckets belong here too.
 
 ## Do it now

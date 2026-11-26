@@ -1,5 +1,7 @@
 # Algorithm and audience
 
+Use for: how YouTube decides what to recommend, CTR and watch time, satisfaction signals, subscribers, search vs browse traffic, who my viewers are, TAM, avatar, the Shorts feed.
+
 Paddy's core claim is that YouTube does not have a separate system to beat. It finds the right videos for each viewer and ranks them by how likely that viewer is to click, watch and be satisfied (L01 03:16, L01 07:26, GC1 01:56). So the job is to understand the audience well enough that the algorithm has an easy case to make. Replacing the word "algorithm" with "audience" is his daily habit is his daily habit (L01 28:31, GC1 02:40).
 
 ## Do it now

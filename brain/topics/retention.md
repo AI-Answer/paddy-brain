@@ -1,5 +1,7 @@
 # Retention
 
+Use for: keeping people watching to the end, boring or slow sections, story structure, scripting, pacing and editing, reading the retention graph, video length that holds attention.
+
 Retention is how long viewers stay and whether they leave satisfied. Paddy gives it two full weeks of teaching because it is a large part of the art of YouTube, and small gains can produce big returns (L05 00:02; Y3 1:15:39). His main point: most of retention is decided before you pick up the camera (L06 01:20).
 
 ## Do it now

@@ -1,5 +1,7 @@
 # Ideas
 
+Use for: coming up with video ideas, finding outliers on my channel or competitors, copying or adapting a competitor's viral video, validating an idea before filming, idea lists and one-pagers.
+
 Paddy's view: the idea sets the ceiling of a video. Production, script, title and thumbnail all work below that ceiling (L02 00:46, Y1 09:29). Most creators spend about an hour a week on ideas, which he calls misallocated (Y5 01:45). This job is about building a steady stream of ideas that pass a filter, and choosing one.
 
 ## Do it now
@@ -8,7 +10,7 @@ Budget about three hours for a first pass. You finish with about ten one-pagers 
 
 1. **Check your strategy first.** Answer six questions: am I hitting the 80% overlap rule, does each idea have CCN fit, what is my objective, is there room in my niche to go bigger, how often can I upload, what am I strongest at (L02 20:00). Done when the six answers are written down.
 
-2. **Set your benchmarks.** Note your channel's average views per video. Flag any of your own videos at 2x that average as internal outliers (L02 30:25). Set an aspirational view target for a new video, meaning whether the idea can reach that number (L02 1:01:14, Y1 58:32). Done when you have an average, an outlier list and a target.
+2. **Set your benchmarks.** Note your channel's average views per video. Flag any of your own videos at 2x that average as internal outliers (L02 30:58). Set an aspirational view target for a new video, meaning whether the idea can reach that number (L02 1:01:14, Y1 58:32). Done when you have an average, an outlier list and a target.
 
 3. **Collect outliers.** Internal: take your top five or six videos from the last one to two years (L02 30:25, Y6 02:07). External: look at competitors and adjacent niches, and keep videos at least 3x their channel's average from the last 365 days (Y1 42:10). Smaller channels are often the best signal, since a 50x outlier on a 1K channel says more than a 9M video on a 3M channel (L02 42:17). Tools such as 1of10, vidIQ or ViewStats can flag these. Without tools, keep an "Outlier Videos" playlist and add to it while you watch (L02 44:14). Done when every outlier has its channel average written next to it.
 
@@ -38,7 +40,7 @@ Budget about three hours for a first pass. You finish with about ten one-pagers 
 ## Rules of thumb and numbers
 
 - **80% overlap.** Aim for 80% audience overlap between videos, and do this about 80% of the time. One video in four or five can experiment (L02 06:58, L02 10:59, Y1 53:36). Paddy calls this a guideline. He softened the original hard rule so the framework does not become a prison (L02 11:33).
-- **Outlier thresholds.** Internal: 2x your average (L02 30:25). External: at least 3x a channel's average, over 365 days (Y1 42:10).
+- **Outlier thresholds.** Internal: 2x your average (L02 30:58). External: at least 3x a channel's average, over 365 days (Y1 42:10).
 - **Pass rate.** Roughly 10-20% of ideas should pass your criteria. Above 25% means the criteria are too loose. Around 4-5% means too strict (GC2 30:13). Paddy's rule of thumb for the strict end: "If you're putting 100 ideas through and you're left with like one or two, it's probably too strict." (Y1 56:39)
 - **Criteria count.** Four or five per channel is what Paddy used in Y1 (Y1 56:39). Six non-negotiables at most in the course version (L02 1:00:41).
 - **Repeat timing.** For one channel's data, an exact repeat of a top video worked best after six to 12 months. Otherwise staircase, improve or twist (US1 25:12). Paddy also says creators overestimate how long they wait (QA2 34:45). See the team and course take below.

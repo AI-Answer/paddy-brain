@@ -9,7 +9,7 @@ Paddy Galloway's YouTube method as a working knowledge base: the full Creator Ac
 In Claude Code, anywhere:
 
 ```
-/paddy ideas   I run a channel about X, here are my last 20 videos ...
+/paddy ideas   @SaminYasar_                → pulls the channel's real numbers + competitor outliers, then 30+ ideas, one-pagers, a pick
 /paddy package <video idea>          → 10+ titles, 3-5 thumbnail concepts
 /paddy intro   <paste intro script>  → review and rewrite
 /paddy diagnose <video stats>        → why it under- or over-performed, what next
@@ -28,6 +28,8 @@ brain/
     algorithm-and-audience  channel-strategy  ideas  packaging  titles  thumbnails
     testing  intros  retention  diagnosis  business  ai-and-workflow
   checklists.md      fast reviews: idea, title, thumbnail, intro, retention plan, test, channel
+  templates.md       the course's working docs: audience overview, outlier breakdown, one-pager, AI ideas prompt,
+                     ideation sheet, thumbnail brief, retention skeleton, launch log
   voice.md           how he explains things
   glossary.md        caption fixes, team, course jargon
   SPEC.md            how the brain is built and cited
@@ -38,7 +40,8 @@ sources/
 build/
   extract/B1-B11     per-source extractions the brain was synthesised from
   *_PROMPT.md        the prompts used, for rebuilding or adding sessions
-mcp/server.py        MCP server (stdio): start_here, read_brain, search, get_source, list_sources
+mcp/server.py        MCP server (stdio). Knowledge: start_here, read_brain, search, get_source, list_sources.
+                     YouTube data: channel_stats, find_outliers, youtube_search (mcp/yt_data.py).
                      search = hybrid: keywords (BM25) + meaning (local bge-small embeddings, no API key)
 skill/SKILL.md       the /paddy skill
 scripts/             import_sources.py, strip_chat_duplicates.py, check_quotes.py
@@ -57,6 +60,18 @@ ln -s ~/dani/paddy-brain/skill ~/.claude/skills/paddy
 ```
 
 Claude Desktop: add the same command to `claude_desktop_config.json` under `mcpServers`.
+
+## YouTube data
+
+Paddy's workflows run on numbers: your channel's average views, your 2x outliers, competitors' 3x+ outliers from the last year, and whether an idea has already been made. Three tools fetch them:
+
+- `channel_stats(channel, limit)`: recent uploads, median long-form views (videos under 7 days old excluded), each video's multiple, outliers flagged, Shorts separated.
+- `find_outliers(channels, days=365, min_multiple=3)`: competitors' outliers ranked by multiple.
+- `youtube_search(query)`: who made it, views, date.
+
+With `YOUTUBE_API_KEY` set (environment, a repo `.env`, or `~/dani/.env`) they use the YouTube Data API: fast, free quota of 10,000 units a day, about 100 per search. Without a key they fall back to yt-dlp: no setup, about 15-30 s per 30-video channel. To get a key: Google Cloud console, enable "YouTube Data API v3", create an API key.
+
+Every tool also runs without MCP: `uv run --script mcp/server.py call channel_stats '{"channel": "@SaminYasar_"}'`.
 
 ## Search
 

@@ -1,5 +1,7 @@
 # Thumbnails
 
+Use for: what to put on a thumbnail, thumbnail ideas and formats, using a face or not, text on thumbnails, borrowing from other creators' thumbnails, briefs and photo shoots, thumbnail branding, AI thumbnails.
+
 A thumbnail is the image a viewer sees for a fraction of a second before they decide to click. Paddy says the concept, meaning what is shown, does most of the work. Design is secondary. Paddy puts the psychology of the click at 80 to 90 percent (Y5 14:16). The title and thumbnail together are the click half of the game, which he puts at about 50 percent (Y1 02:44).
 
 ## Do it now

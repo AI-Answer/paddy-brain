@@ -1,5 +1,7 @@
 # AI and workflow
 
+Use for: where to spend production time, using AI or ChatGPT in scripts and ideation, staying human, tools, team and process, posting habits, motivation, burnout, handling flops.
+
 This job is deciding where your hours go, where AI helps, and how to keep a channel running long enough to learn from it. Paddy's core claim: packaging is about half of the result, but most creators spend very little time on it (Y1 1:06:10, QA5 47:46). The rest of his advice follows from that.
 
 ## Do it now

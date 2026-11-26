@@ -1,5 +1,7 @@
 # Testing
 
+Use for: A/B testing thumbnails and titles, when to change a thumbnail or title after upload, reviving an old video, reading inconclusive tests, small-channel testing.
+
 Testing means running thumbnail and title options against each other on a live video, then deciding what to keep. Paddy's point is that every creator leaves views on the table, and that a test plus a clear expected outcome is how you find them (L04 44:32; L04 43:48). Doing the exercise also builds the packaging skill, even when a test is inconclusive (QA4 36:35; QA3-chat).
 
 ## Do it now

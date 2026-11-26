@@ -1,5 +1,7 @@
 # Titles
 
+Use for: writing a better title, brainstorming title options, title length and wording, keywords and search in titles, choosing between titles.
+
 The title is the words a viewer reads after the thumbnail has stopped them. It decides whether the click happens, so Paddy writes titles first, makes each one carry emotion, interest or uniqueness, and keeps it short enough to read in a glance (Y1 1:13:58; L04 05:06; L03 26:43).
 
 ## Do it now

@@ -1,5 +1,7 @@
 # Diagnosis
 
+Use for: why a video flopped or blew up, falling or stalled views, reading Studio analytics and performance curves, judging a result, deciding what to change next.
+
 Diagnosis answers two questions: why did this video or channel perform the way it did, and what do I do next. Paddy's order is fixed. Set an expected outcome before upload, compare the result with that expectation and with the channel average, explain it with the audience first, and only then consider external causes or the algorithm (L04 48:25, GC1 00:41, L01 30:18). For how to change a test or thumbnail once results arrive, see the testing topic.
 
 ## Do it now

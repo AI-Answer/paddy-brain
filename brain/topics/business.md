@@ -1,5 +1,7 @@
 # Business
 
+Use for: making money from a channel, sponsors and brand deals and what to charge, selling a course or product, calls to action, ad breaks, business channels, links off YouTube, dubbing.
+
 This job is turning views into money without damaging the channel: sponsors, brand deals, offers, calls to action, dubbing, business channels and links off YouTube. Paddy's view is that views come first and everything else is downstream of them. For most creators the model is ads and sponsors, then digital products, then physical products (Y1 2:26:26). The sequence below is built for a channel that already has some views.
 
 ## Do it now

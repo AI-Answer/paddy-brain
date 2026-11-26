@@ -11,7 +11,8 @@ Methods
   hybrid+      hybrid on a cleaned index: raw student chat logs dropped, brain sections embedded in
                small pieces (score = best piece), brain results boosted
 
-Usage: uv run --script scripts/eval_search.py [--k 5]
+Usage: uv run --script scripts/eval_search.py [--k 5]        full method comparison
+       uv run --script scripts/eval_search.py --shipped      quick check of the search the server ships
 Writes build/eval/results.json (top-k per method per query) and build/eval/judge.md (deduplicated
 snippets, method labels hidden, for blind relevance judging). Embeddings cached in build/.cache/.
 """
@@ -53,6 +54,39 @@ QUERIES = [
     ("how do I sell my course from my videos", ["business"]),
     ("a competitor's video went viral, can I make the same one", ["ideas"]),
 ]
+
+# Held out: written after the topic files' "Use for" lines, to check routing without tuning to the test.
+HELD_OUT = [
+    ("nobody watches past the opening", ["intros"]),
+    ("what do I do when a video tanks", ["diagnosis", "testing"]),
+    ("ideas for my next upload", ["ideas"]),
+    ("how to make thumbnails people click", ["thumbnails", "packaging"]),
+    ("is my title too long", ["titles"]),
+    ("how many times a week should I post", ["channel-strategy"]),
+    ("how much money should I ask a sponsor for", ["business"]),
+    ("my audience gets bored halfway through", ["retention"]),
+    ("should I swap the thumbnail on an old video", ["testing"]),
+    ("can AI help me make my videos", ["ai-and-workflow"]),
+    ("how does the youtube algorithm work", ["algorithm-and-audience"]),
+    ("my channel is stuck at the same views", ["channel-strategy", "diagnosis"]),
+]
+
+
+def shipped(k=5):
+    """Score the search the server actually ships: right topic file in top k, and as the top result."""
+    import time as _t
+    ix = srv.Index()
+    while ix.model is None and ix.semantic_error is None:
+        _t.sleep(0.2)
+    kinds = {"brain", "transcript", "chat", "page"}
+    for name, qs in (("original 24", QUERIES), ("held-out 12", HELD_OUT)):
+        top_k = top_1 = 0
+        for q, gold in qs:
+            res = ix.search(q, kinds, k)
+            ok = [c[0].startswith(tuple(f"brain/topics/{g}#" for g in gold)) for c in res]
+            top_k += any(ok); top_1 += bool(ok and ok[0])
+        print(f"shipped search, {name}: right topic in top {k} {top_k}/{len(qs)}, as top result {top_1}/{len(qs)}")
+
 
 RAW_LOG = re.compile(r"(?m)^(\d{2}:\d{2}:\d{2}\s|20\d\d-\d\d-\d\d \d\d:\d\d)")
 
@@ -216,4 +250,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    shipped() if "--shipped" in sys.argv else main()

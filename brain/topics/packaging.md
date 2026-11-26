@@ -1,5 +1,7 @@
 # Packaging
 
+Use for: getting more clicks, low click-through, title and thumbnail working together, clickbait without misleading, planning the package before filming, the 15 packaging principles.
+
 Packaging is the title and thumbnail, the wrapper that gets a viewer to click. Paddy's view is that YouTube is a click-and-watch platform, so you must decide what to make and how to package it before filming, because the viewer still chooses by clicking (Y3 01:31; Y1 02:13). He calls packaging at least 50 percent of performance, and says most creators spend 1 to 3 percent of their time on it (QA3 01:57).
 
 ## Do it now

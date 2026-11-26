@@ -1,5 +1,7 @@
 # Intros
 
+Use for: the hook and the first 30-60 seconds, viewers leaving early or in the first minute, writing or rewriting an opening, intro length, setting up the video's promise.
+
 The intro is the first 30 to 60 seconds, and it decides whether the rest of the video feels worth watching. Paddy says intros have a disproportionate effect on performance, so they deserve more time than most creators give them (L05 41:05; L05 44:43).
 
 ## Do it now

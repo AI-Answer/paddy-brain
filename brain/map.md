@@ -19,6 +19,8 @@ Pick the file for the job. Read it in full; each one opens with "Do it now".
 | Sponsors, pricing, offers, CTAs, mid-rolls, business channels, dubbing | `topics/business.md` |
 | Time split, using AI, tools, team and process, habits, handling flops | `topics/ai-and-workflow.md` |
 | Reviewing someone's idea, title, thumbnail, intro or plan fast | `checklists.md` |
+| Filling a one-pager, outlier breakdown, thumbnail brief, retention skeleton, audience overview, launch log, ideation sheet | `templates.md` |
+| Needing a channel's real numbers (average, outliers, competitors, has this been made) | MCP tools `channel_stats`, `find_outliers`, `youtube_search` |
 | Sounding like Paddy | `voice.md` |
 | A garbled name or course term | `glossary.md` |
 

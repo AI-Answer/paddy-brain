@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["mcp>=2,<3", "fastembed", "numpy"]
+# dependencies = ["mcp>=2,<3", "fastembed", "numpy", "youtube-transcript-api>=1.2"]
 # ///
 """Paddy Brain MCP server: retrieval over Paddy Galloway's course knowledge.
 
@@ -22,7 +22,8 @@ mcp = MCPServer(
     instructions=(
         "Knowledge base built from Paddy Galloway's YouTube course (Creator Accelerator, Cohort 11, 2026) "
         "and his public talks. Call start_here first, then read_brain for the topic files the map points to, "
-        "then search / get_source to find and verify specifics. Cite ids and timestamps like (L04 48:25). "
+        "then search / get_source to find and verify specifics. For any named channel, pull real numbers with "
+        "channel_stats / find_outliers / youtube_search and fill brain/templates.md. Cite ids and timestamps like (L04 48:25). "
         "Only state what the brain or sources support; say NOT IN BRAIN otherwise. Quotes must be verbatim."
     ),
 )
@@ -297,6 +298,128 @@ def list_sources() -> str:
     return read(os.path.join(SOURCES, "catalog.md"))
 
 
+# ---------- YouTube data: the numbers Paddy's workflows run on ----------
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import yt_data as yt  # noqa: E402
+
+
+@mcp.tool()
+def channel_stats(channel: str, limit: int = 30) -> str:
+    """A channel's recent uploads with views and each video's multiple of the channel average, the way Paddy
+    benchmarks (ideas step 2, diagnosis). channel: @handle, channel URL or UC... id. limit: recent uploads to
+    read (max 200). Long-form and Shorts are separated; the average is the median of long-form videos older
+    than 7 days. Videos at 2x+ are flagged as internal outliers."""
+    try:
+        n = max(5, min(limit, 200))
+        ch = yt.resolve_channel(channel, n)
+        vs = yt.recent_uploads(ch, n)
+    except Exception as e:
+        return str(e) if isinstance(e, yt.YTError) else f"Lookup failed ({type(e).__name__}). Check the channel handle."
+    st = yt.summarize(vs)
+    med = st["median"] or 1
+    longs = [v for v in vs if v["seconds"] > yt.SHORT_MAX_SECONDS]
+    shorts = [v for v in vs if v["seconds"] <= yt.SHORT_MAX_SECONDS]
+    out = [f"# {ch['title']} ({yt.fmt_views(ch['subscribers'])} subscribers)" + yt.small_channel_warning(ch),
+           f"Last {len(vs)} uploads: {len(longs)} long-form, {len(shorts)} Shorts.",
+           f"Long-form average views: median {yt.fmt_views(st['median'])}, mean {yt.fmt_views(st['mean'])} "
+           "(median is the benchmark; one viral video inflates the mean).",
+           "Internal outlier = 2x+ the average (L02 30:58). Views are lifetime, so the newest videos are still climbing.",
+           f"Data: {yt.backend()}.",
+           "", "| date | views | x avg | length | title |", "|---|---|---|---|---|"]
+    for v in longs:
+        x = v["views"] / med
+        flag = " **outlier**" if x >= 2 else ""
+        out.append(f"| {v['published']} | {yt.fmt_views(v['views'])} | {x:.1f}x{flag} | {yt.duration(v['seconds'])} | "
+                   f"{v['title']} (youtu.be/{v['id']}) |")
+    if shorts:
+        sm = int(sorted(x["views"] for x in shorts)[len(shorts) // 2])
+        out += ["", f"Shorts: {len(shorts)}, median {yt.fmt_views(sm)} views (separate audience; not in the long-form average)."]
+    return "\n".join(out)
+
+
+@mcp.tool()
+def find_outliers(channels: list[str], days: int = 365, min_multiple: float = 3.0, per_channel: int = 50) -> str:
+    """External outliers, the way Paddy researches ideas (ideas step 3): for each competitor or adjacent
+    channel, long-form videos from the last `days` days at `min_multiple`x+ that channel's average views
+    (Paddy's bar: 3x+ within 365 days, Y1 42:10). Smaller channels' outliers are often the strongest signal
+    (L02 42:17). channels: list of @handles, URLs or UC... ids (up to 15)."""
+    since = (yt.datetime.now(yt.timezone.utc) - yt.timedelta(days=days)).date().isoformat()
+    rows, notes = [], []
+    for c in channels[:15]:
+        try:
+            n = max(10, min(per_channel, 200))
+            ch = yt.resolve_channel(c, n)
+            vs = yt.recent_uploads(ch, n)
+        except Exception as e:  # one bad channel must not sink the scan
+            notes.append(f"- {c}: {e if isinstance(e, yt.YTError) else 'lookup failed (' + type(e).__name__ + ')'}")
+            continue
+        st = yt.summarize(vs)
+        med = st["median"] or 1
+        hits = [v for v in vs if v["seconds"] > yt.SHORT_MAX_SECONDS and v["published"] >= since and v["views"] / med >= min_multiple]
+        dated = sorted(v["published"] for v in vs if v["published"] != "?")
+        window = f"back to {dated[0]}" if dated else "dates unknown"
+        short_window = " (does not reach the full window: raise per_channel)" if dated and dated[0] > since and len(vs) >= n else ""
+        notes.append(f"- {ch['title']}: {yt.fmt_views(ch['subscribers'])} subs, median {yt.fmt_views(st['median'])}, "
+                     f"{len(hits)} outliers in the last {len(vs)} uploads ({window}){short_window}{yt.small_channel_warning(ch)}")
+        rows += [(v["views"] / med, v, ch) for v in hits]
+    rows.sort(key=lambda r: -r[0])
+    out = [f"# Outliers: {min_multiple:g}x+ the channel's median long-form views, uploads since {since}",
+           "Each channel is scanned for its last `per_channel` uploads; the window per channel is shown below.", "", *notes, "",
+           "| x median | views | channel median | date | channel | title |", "|---|---|---|---|---|---|"]
+    for x, v, ch in rows:
+        out.append(f"| {x:.1f}x | {yt.fmt_views(v['views'])} | {yt.fmt_views(int(v['views'] / x))} | {v['published']} | "
+                   f"{ch['title']} | {v['title']} (youtu.be/{v['id']}) |")
+    if not rows:
+        out.append("| - | - | - | - | - | none found |")
+    out += ["", "Next (ideas.md step 4): explain each outlier by topic, format, emotion, packaging, story (open the top ones with "
+            "video_transcript for the real hook and structure); then repeat / staircase / twist. "
+            "Adapt, never copy another channel's outlier directly (L02 42:17)."]
+    return "\n".join(out)
+
+
+@mcp.tool()
+def video_transcript(video: str, start: str = "0:00", words: int = 600) -> str:
+    """Read what a video actually says, from its captions: the intro by default (for an outlier breakdown's hook
+    and structure, ideas step 4, or an intro review), or any part from `start` (e.g. '5:30'). video: URL or id.
+    words: how much to return (max 3000). Fails if the video has no captions."""
+    try:
+        return yt.transcript(video, start, max(100, min(words, 3000)))
+    except Exception as e:
+        return str(e) if isinstance(e, yt.YTError) else f"No transcript ({type(e).__name__}). The video may have no captions."
+
+
+@mcp.tool()
+def youtube_search(query: str, limit: int = 10, order: str = "relevance") -> str:
+    """Search YouTube for an idea or title to check whether it has been made and how it did (ideas step 5:
+    made and flopped with no clear reason = negative data, L02 50:04; ethical stealing research: search key
+    terms sorted by most popular, L04 37:31). order: 'relevance' or 'viewCount'. With an API key it costs ~100
+    quota units; without one it uses yt-dlp."""
+    try:
+        vs, subs = yt.search(query, max(1, min(limit, 25)), "viewCount" if order == "viewCount" else "relevance")
+    except yt.YTError as e:
+        return str(e)
+    out = [f"# YouTube search: {query} ({order}; data: {yt.backend()})", "",
+           "| views | channel (subs) | date | length | title |", "|---|---|---|---|---|"]
+    for v in vs:
+        sub = f" ({yt.fmt_views(subs[v['channel_id']])})" if v["channel_id"] in subs else ""
+        out.append(f"| {yt.fmt_views(v['views'])} | {v['channel']}{sub} | "
+                   f"{v['published']} | {yt.duration(v['seconds'])} | {v['title']} (youtu.be/{v['id']}) |")
+    out += ["", "Views next to subscriber count is a rough signal only; for a real multiple run channel_stats on the channel."]
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
-    index()  # build the keyword index and start loading embeddings before the first query
-    mcp.run()
+    if len(sys.argv) > 1 and sys.argv[1] == "call":  # CLI: server.py call <tool> '<json args>'
+        import json
+        fn = {f.__name__: f for f in (start_here, read_brain, search, get_source, list_sources,
+                                      channel_stats, find_outliers, video_transcript, youtube_search)}[sys.argv[2]]
+        args = json.loads(sys.argv[3]) if len(sys.argv) > 3 else {}
+        if fn is search:
+            ix = index()
+            while ix.model is None and ix.semantic_error is None:
+                threading.Event().wait(0.2)
+        print(fn(**args))
+    else:
+        index()  # build the keyword index and start loading embeddings before the first query
+        mcp.run()
